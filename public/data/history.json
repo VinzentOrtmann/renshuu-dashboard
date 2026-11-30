@@ -37575,11 +37575,11 @@
     },
     {
       "date": "2026-11-30",
-      "capturedAt": "2026-11-30T09:46:16.388Z",
-      "adventureLevel": 245,
+      "capturedAt": "2026-11-30T14:34:30.822Z",
+      "adventureLevel": 246,
       "studiedToday": {
-        "all": 69,
-        "vocab": 69,
+        "all": 195,
+        "vocab": 195,
         "kanji": 0,
         "grammar": 0,
         "sent": 0,
@@ -37587,8 +37587,8 @@
         "aconj": 0
       },
       "studiedTotal": {
-        "all": 6965,
-        "vocab": 5100,
+        "all": 6966,
+        "vocab": 5101,
         "kanji": 672,
         "grammar": 234,
         "sent": 959
@@ -37636,17 +37636,6 @@
       },
       "schedules": [
         {
-          "id": "9501014",
-          "name": "Kaishi1.5K",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 1479,
-          "totalCount": 1479,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 94
-        },
-        {
           "id": "9664895",
           "name": "Pre-Advanced Words (N2)",
           "booktype": "vocab",
@@ -37655,29 +37644,29 @@
           "totalCount": 1738,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 181
+          "dueToday": 170
         },
         {
           "id": "8983851",
           "name": "Words for Intermediate",
           "booktype": "vocab",
           "isFrozen": false,
-          "studiedCount": 2386,
+          "studiedCount": 2396,
           "totalCount": 2473,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 1267
+          "newToday": 9,
+          "newThisWeek": 9,
+          "dueToday": 1183
         },
         {
           "id": "9813776",
           "name": "できる日本語中級",
           "booktype": "vocab",
           "isFrozen": false,
-          "studiedCount": 1027,
+          "studiedCount": 1031,
           "totalCount": 2386,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 334
+          "dueToday": 287
         },
         {
           "id": "9216681",
@@ -37840,6 +37829,17 @@
           "isFrozen": false,
           "studiedCount": 104,
           "totalCount": 104,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 0
+        },
+        {
+          "id": "9501014",
+          "name": "Kaishi1.5K",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 1479,
+          "totalCount": 1479,
           "newToday": 0,
           "newThisWeek": 0,
           "dueToday": 0
