@@ -37914,11 +37914,11 @@
     },
     {
       "date": "2026-12-01",
-      "capturedAt": "2026-12-01T09:52:58.401Z",
-      "adventureLevel": 246,
+      "capturedAt": "2026-12-01T17:17:13.452Z",
+      "adventureLevel": 247,
       "studiedToday": {
-        "all": 280,
-        "vocab": 264,
+        "all": 433,
+        "vocab": 417,
         "kanji": 16,
         "grammar": 0,
         "sent": 0,
@@ -37926,8 +37926,8 @@
         "aconj": 0
       },
       "studiedTotal": {
-        "all": 6991,
-        "vocab": 5126,
+        "all": 7001,
+        "vocab": 5136,
         "kanji": 672,
         "grammar": 234,
         "sent": 959
@@ -37936,7 +37936,7 @@
         "vocab": {
           "n1": 9,
           "n2": 22,
-          "n3": 97,
+          "n3": 98,
           "n4": 100,
           "n5": 100,
           "n6": 100,
@@ -37983,7 +37983,7 @@
           "totalCount": 1738,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 165
+          "dueToday": 153
         },
         {
           "id": "8983851",
@@ -37994,7 +37994,7 @@
           "totalCount": 2473,
           "newToday": 20,
           "newThisWeek": 20,
-          "dueToday": 1142
+          "dueToday": 991
         },
         {
           "id": "9813776",
@@ -38005,7 +38005,7 @@
           "totalCount": 2386,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 281
+          "dueToday": 250
         },
         {
           "id": "9216681",
