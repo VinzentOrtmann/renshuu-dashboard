@@ -38253,20 +38253,20 @@
     },
     {
       "date": "2026-12-02",
-      "capturedAt": "2026-12-02T00:27:50.555Z",
-      "adventureLevel": 247,
+      "capturedAt": "2026-12-02T16:44:49.054Z",
+      "adventureLevel": 248,
       "studiedToday": {
-        "all": 0,
-        "vocab": 0,
-        "kanji": 0,
+        "all": 438,
+        "vocab": 399,
+        "kanji": 38,
         "grammar": 0,
-        "sent": 0,
+        "sent": 1,
         "conj": 0,
         "aconj": 0
       },
       "studiedTotal": {
-        "all": 7001,
-        "vocab": 5136,
+        "all": 7022,
+        "vocab": 5157,
         "kanji": 672,
         "grammar": 234,
         "sent": 959
@@ -38275,7 +38275,7 @@
         "vocab": {
           "n1": 9,
           "n2": 22,
-          "n3": 98,
+          "n3": 99,
           "n4": 100,
           "n5": 100,
           "n6": 100,
@@ -38305,7 +38305,7 @@
         }
       },
       "dayStreaks": {
-        "vocab": 180,
+        "vocab": 181,
         "kanji": 0,
         "grammar": 0,
         "sent": 0,
@@ -38318,33 +38318,33 @@
           "name": "Pre-Advanced Words (N2)",
           "booktype": "vocab",
           "isFrozen": false,
-          "studiedCount": 381,
+          "studiedCount": 383,
           "totalCount": 1738,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 153
+          "dueToday": 135
         },
         {
           "id": "8983851",
           "name": "Words for Intermediate",
           "booktype": "vocab",
           "isFrozen": false,
-          "studiedCount": 2422,
+          "studiedCount": 2443,
           "totalCount": 2473,
           "newToday": 20,
           "newThisWeek": 20,
-          "dueToday": 991
+          "dueToday": 862
         },
         {
           "id": "9813776",
           "name": "できる日本語中級",
           "booktype": "vocab",
           "isFrozen": false,
-          "studiedCount": 1035,
+          "studiedCount": 1038,
           "totalCount": 2386,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 250
+          "dueToday": 219
         },
         {
           "id": "9216681",
@@ -38355,7 +38355,7 @@
           "totalCount": 379,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 331
+          "dueToday": 344
         },
         {
           "id": "9179012",
@@ -38366,7 +38366,7 @@
           "totalCount": 200,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 94
+          "dueToday": 88
         },
         {
           "id": "9710674",
@@ -38380,17 +38380,6 @@
           "dueToday": 25
         },
         {
-          "id": "8277523",
-          "name": "Pre-Intermediate Kanji (N4)",
-          "booktype": "kanji",
-          "isFrozen": false,
-          "studiedCount": 168,
-          "totalCount": 168,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 34
-        },
-        {
           "id": "9814047",
           "name": "できる日本語中級",
           "booktype": "kanji",
@@ -38399,7 +38388,7 @@
           "totalCount": 832,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 319
+          "dueToday": 324
         },
         {
           "id": "8983957",
@@ -38455,17 +38444,6 @@
           "newToday": 0,
           "newThisWeek": 0,
           "dueToday": 22
-        },
-        {
-          "id": "8376486",
-          "name": "Beginner Sentences (N5)",
-          "booktype": "sent",
-          "isFrozen": false,
-          "studiedCount": 672,
-          "totalCount": 672,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 1
         },
         {
           "id": "9275775",
@@ -38573,6 +38551,28 @@
           "isFrozen": false,
           "studiedCount": 80,
           "totalCount": 80,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 0
+        },
+        {
+          "id": "8277523",
+          "name": "Pre-Intermediate Kanji (N4)",
+          "booktype": "kanji",
+          "isFrozen": false,
+          "studiedCount": 168,
+          "totalCount": 168,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 0
+        },
+        {
+          "id": "8376486",
+          "name": "Beginner Sentences (N5)",
+          "booktype": "sent",
+          "isFrozen": false,
+          "studiedCount": 672,
+          "totalCount": 672,
           "newToday": 0,
           "newThisWeek": 0,
           "dueToday": 0
