@@ -38931,7 +38931,7 @@
     },
     {
       "date": "2026-12-04",
-      "capturedAt": "2026-12-04T10:37:05.789Z",
+      "capturedAt": "2026-12-04T11:18:34.155Z",
       "adventureLevel": 249,
       "studiedToday": {
         "all": 179,
@@ -38997,7 +38997,7 @@
           "booktype": "vocab",
           "isFrozen": false,
           "studiedCount": 178,
-          "totalCount": 179,
+          "totalCount": 180,
           "newToday": 0,
           "newThisWeek": 0,
           "dueToday": 0
