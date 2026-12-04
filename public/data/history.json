@@ -38931,20 +38931,20 @@
     },
     {
       "date": "2026-12-04",
-      "capturedAt": "2026-12-04T11:18:34.155Z",
+      "capturedAt": "2026-12-04T13:41:36.491Z",
       "adventureLevel": 249,
       "studiedToday": {
-        "all": 179,
-        "vocab": 108,
+        "all": 330,
+        "vocab": 258,
         "kanji": 70,
         "grammar": 0,
-        "sent": 1,
+        "sent": 2,
         "conj": 0,
         "aconj": 0
       },
       "studiedTotal": {
-        "all": 7022,
-        "vocab": 5157,
+        "all": 7045,
+        "vocab": 5180,
         "kanji": 672,
         "grammar": 234,
         "sent": 959
@@ -38992,17 +38992,6 @@
       },
       "schedules": [
         {
-          "id": "9179005",
-          "name": "Mining",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 178,
-          "totalCount": 180,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 0
-        },
-        {
           "id": "9664895",
           "name": "Pre-Advanced Words (N2)",
           "booktype": "vocab",
@@ -39011,29 +39000,29 @@
           "totalCount": 1738,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 162
+          "dueToday": 154
         },
         {
           "id": "8983851",
           "name": "Words for Intermediate",
           "booktype": "vocab",
           "isFrozen": false,
-          "studiedCount": 2443,
+          "studiedCount": 2464,
           "totalCount": 2473,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 1182
+          "newToday": 20,
+          "newThisWeek": 20,
+          "dueToday": 1059
         },
         {
           "id": "9813776",
           "name": "できる日本語中級",
           "booktype": "vocab",
           "isFrozen": false,
-          "studiedCount": 1038,
+          "studiedCount": 1044,
           "totalCount": 2386,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 290
+          "dueToday": 270
         },
         {
           "id": "9216681",
@@ -39051,11 +39040,11 @@
           "name": "Kanji for Mining",
           "booktype": "kanji",
           "isFrozen": false,
-          "studiedCount": 159,
-          "totalCount": 200,
+          "studiedCount": 163,
+          "totalCount": 204,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 88
+          "dueToday": 91
         },
         {
           "id": "9710674",
@@ -39146,17 +39135,6 @@
           "dueToday": 112
         },
         {
-          "id": "9178698",
-          "name": "Pre-Intermediate Sentences (N4)",
-          "booktype": "sent",
-          "isFrozen": false,
-          "studiedCount": 158,
-          "totalCount": 158,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 1
-        },
-        {
           "id": "9066023",
           "name": "Verb Conjugations",
           "booktype": "conj",
@@ -39198,6 +39176,17 @@
           "totalCount": 104,
           "newToday": 0,
           "newThisWeek": 0,
+          "dueToday": 0
+        },
+        {
+          "id": "9179005",
+          "name": "Mining",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 180,
+          "totalCount": 180,
+          "newToday": 2,
+          "newThisWeek": 2,
           "dueToday": 0
         },
         {
@@ -39262,6 +39251,17 @@
           "isFrozen": false,
           "studiedCount": 672,
           "totalCount": 672,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 0
+        },
+        {
+          "id": "9178698",
+          "name": "Pre-Intermediate Sentences (N4)",
+          "booktype": "sent",
+          "isFrozen": false,
+          "studiedCount": 158,
+          "totalCount": 158,
           "newToday": 0,
           "newThisWeek": 0,
           "dueToday": 0
