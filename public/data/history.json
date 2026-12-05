@@ -39270,11 +39270,11 @@
     },
     {
       "date": "2026-12-05",
-      "capturedAt": "2026-12-05T02:41:21.481Z",
+      "capturedAt": "2026-12-05T19:33:22.934Z",
       "adventureLevel": 249,
       "studiedToday": {
-        "all": 0,
-        "vocab": 0,
+        "all": 8,
+        "vocab": 8,
         "kanji": 0,
         "grammar": 0,
         "sent": 0,
@@ -39350,7 +39350,7 @@
           "totalCount": 1479,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 130
+          "dueToday": 126
         },
         {
           "id": "9179005",
@@ -39383,18 +39383,7 @@
           "totalCount": 2473,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 1229
-        },
-        {
-          "id": "8260191",
-          "name": "Words for Japanese Basics",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 507,
-          "totalCount": 507,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 8
+          "dueToday": 1228
         },
         {
           "id": "8375655",
@@ -39405,7 +39394,7 @@
           "totalCount": 1074,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 27
+          "dueToday": 26
         },
         {
           "id": "7932506",
@@ -39416,7 +39405,7 @@
           "totalCount": 685,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 15
+          "dueToday": 13
         },
         {
           "id": "9813776",
@@ -39427,7 +39416,7 @@
           "totalCount": 2386,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 345
+          "dueToday": 343
         },
         {
           "id": "9216681",
@@ -39579,6 +39568,17 @@
           "isFrozen": false,
           "studiedCount": 104,
           "totalCount": 104,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 0
+        },
+        {
+          "id": "8260191",
+          "name": "Words for Japanese Basics",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 507,
+          "totalCount": 507,
           "newToday": 0,
           "newThisWeek": 0,
           "dueToday": 0
