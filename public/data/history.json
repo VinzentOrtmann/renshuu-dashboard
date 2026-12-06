@@ -39609,11 +39609,11 @@
     },
     {
       "date": "2026-12-06",
-      "capturedAt": "2026-12-06T08:46:03.862Z",
+      "capturedAt": "2026-12-06T18:18:15.443Z",
       "adventureLevel": 250,
       "studiedToday": {
-        "all": 36,
-        "vocab": 36,
+        "all": 116,
+        "vocab": 116,
         "kanji": 0,
         "grammar": 0,
         "sent": 0,
@@ -39621,8 +39621,8 @@
         "aconj": 0
       },
       "studiedTotal": {
-        "all": 7045,
-        "vocab": 5180,
+        "all": 7046,
+        "vocab": 5181,
         "kanji": 672,
         "grammar": 234,
         "sent": 959
@@ -39678,18 +39678,7 @@
           "totalCount": 1479,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 166
-        },
-        {
-          "id": "9179005",
-          "name": "Mining",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 180,
-          "totalCount": 180,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 25
+          "dueToday": 130
         },
         {
           "id": "9664895",
@@ -39700,7 +39689,7 @@
           "totalCount": 1738,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 187
+          "dueToday": 182
         },
         {
           "id": "8983851",
@@ -39711,18 +39700,7 @@
           "totalCount": 2473,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 1311
-        },
-        {
-          "id": "8375655",
-          "name": "Words for Pre-Intermediate",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 1074,
-          "totalCount": 1074,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 49
+          "dueToday": 1301
         },
         {
           "id": "9813776",
@@ -39733,7 +39711,7 @@
           "totalCount": 2386,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 378
+          "dueToday": 351
         },
         {
           "id": "9216681",
@@ -39752,7 +39730,7 @@
           "booktype": "kanji",
           "isFrozen": false,
           "studiedCount": 163,
-          "totalCount": 204,
+          "totalCount": 205,
           "newToday": 0,
           "newThisWeek": 0,
           "dueToday": 92
@@ -39901,12 +39879,34 @@
           "dueToday": 0
         },
         {
+          "id": "9179005",
+          "name": "Mining",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 181,
+          "totalCount": 181,
+          "newToday": 1,
+          "newThisWeek": 1,
+          "dueToday": 0
+        },
+        {
           "id": "8260191",
           "name": "Words for Japanese Basics",
           "booktype": "vocab",
           "isFrozen": false,
           "studiedCount": 507,
           "totalCount": 507,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 0
+        },
+        {
+          "id": "8375655",
+          "name": "Words for Pre-Intermediate",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 1074,
+          "totalCount": 1074,
           "newToday": 0,
           "newThisWeek": 0,
           "dueToday": 0
