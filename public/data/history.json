@@ -39609,7 +39609,7 @@
     },
     {
       "date": "2026-12-06",
-      "capturedAt": "2026-12-06T01:16:27.980Z",
+      "capturedAt": "2026-12-06T02:15:41.131Z",
       "adventureLevel": 249,
       "studiedToday": {
         "all": 0,
@@ -39661,8 +39661,8 @@
         }
       },
       "dayStreaks": {
-        "vocab": 184,
-        "kanji": 0,
+        "vocab": 185,
+        "kanji": 1,
         "grammar": 0,
         "sent": 0,
         "conj": 0,
@@ -39689,7 +39689,18 @@
           "totalCount": 1479,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 126
+          "dueToday": 183
+        },
+        {
+          "id": "8187284",
+          "name": "Katakana",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 104,
+          "totalCount": 104,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 1
         },
         {
           "id": "9179005",
@@ -39700,7 +39711,7 @@
           "totalCount": 180,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 16
+          "dueToday": 25
         },
         {
           "id": "9664895",
@@ -39711,7 +39722,7 @@
           "totalCount": 1738,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 180
+          "dueToday": 187
         },
         {
           "id": "8983851",
@@ -39722,7 +39733,18 @@
           "totalCount": 2473,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 1228
+          "dueToday": 1311
+        },
+        {
+          "id": "8260191",
+          "name": "Words for Japanese Basics",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 507,
+          "totalCount": 507,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 10
         },
         {
           "id": "8375655",
@@ -39733,7 +39755,7 @@
           "totalCount": 1074,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 26
+          "dueToday": 54
         },
         {
           "id": "7932506",
@@ -39744,7 +39766,7 @@
           "totalCount": 685,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 13
+          "dueToday": 25
         },
         {
           "id": "9813776",
@@ -39755,7 +39777,7 @@
           "totalCount": 2386,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 343
+          "dueToday": 382
         },
         {
           "id": "9216681",
@@ -39766,7 +39788,7 @@
           "totalCount": 379,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 329
+          "dueToday": 340
         },
         {
           "id": "9179012",
@@ -39777,7 +39799,7 @@
           "totalCount": 204,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 91
+          "dueToday": 92
         },
         {
           "id": "7932508",
@@ -39788,7 +39810,7 @@
           "totalCount": 80,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 3
+          "dueToday": 4
         },
         {
           "id": "9710674",
@@ -39810,7 +39832,7 @@
           "totalCount": 168,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 7
+          "dueToday": 9
         },
         {
           "id": "9814047",
@@ -39821,7 +39843,7 @@
           "totalCount": 832,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 311
+          "dueToday": 320
         },
         {
           "id": "8983957",
@@ -39899,28 +39921,6 @@
           "newToday": 0,
           "newThisWeek": 0,
           "dueToday": 37
-        },
-        {
-          "id": "8187284",
-          "name": "Katakana",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 104,
-          "totalCount": 104,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 0
-        },
-        {
-          "id": "8260191",
-          "name": "Words for Japanese Basics",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 507,
-          "totalCount": 507,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 0
         },
         {
           "id": "8376486",
