@@ -40287,11 +40287,11 @@
     },
     {
       "date": "2026-12-08",
-      "capturedAt": "2026-12-08T07:03:39.643Z",
+      "capturedAt": "2026-12-08T08:38:35.090Z",
       "adventureLevel": 252,
       "studiedToday": {
-        "all": 0,
-        "vocab": 0,
+        "all": 21,
+        "vocab": 21,
         "kanji": 0,
         "grammar": 0,
         "sent": 0,
@@ -40356,18 +40356,7 @@
           "totalCount": 1479,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 136
-        },
-        {
-          "id": "9179005",
-          "name": "Mining",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 181,
-          "totalCount": 181,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 21
+          "dueToday": 133
         },
         {
           "id": "9664895",
@@ -40378,7 +40367,7 @@
           "totalCount": 1738,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 182
+          "dueToday": 179
         },
         {
           "id": "8983851",
@@ -40389,7 +40378,7 @@
           "totalCount": 2473,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 1177
+          "dueToday": 1172
         },
         {
           "id": "8260191",
@@ -40433,7 +40422,7 @@
           "totalCount": 2386,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 336
+          "dueToday": 332
         },
         {
           "id": "9216681",
@@ -40607,6 +40596,17 @@
           "isFrozen": false,
           "studiedCount": 104,
           "totalCount": 104,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 0
+        },
+        {
+          "id": "9179005",
+          "name": "Mining",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 181,
+          "totalCount": 181,
           "newToday": 0,
           "newThisWeek": 0,
           "dueToday": 0
