@@ -40626,11 +40626,11 @@
     },
     {
       "date": "2026-12-09",
-      "capturedAt": "2026-12-09T05:35:15.579Z",
+      "capturedAt": "2026-12-09T12:38:13.198Z",
       "adventureLevel": 254,
       "studiedToday": {
-        "all": 0,
-        "vocab": 0,
+        "all": 67,
+        "vocab": 67,
         "kanji": 0,
         "grammar": 0,
         "sent": 0,
@@ -40687,17 +40687,6 @@
       },
       "schedules": [
         {
-          "id": "8260190",
-          "name": "Hiragana",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 104,
-          "totalCount": 104,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 1
-        },
-        {
           "id": "9501014",
           "name": "Kaishi1.5K",
           "booktype": "vocab",
@@ -40706,29 +40695,7 @@
           "totalCount": 1479,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 48
-        },
-        {
-          "id": "8187284",
-          "name": "Katakana",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 104,
-          "totalCount": 104,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 1
-        },
-        {
-          "id": "9179005",
-          "name": "Mining",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 181,
-          "totalCount": 181,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 15
+          "dueToday": 19
         },
         {
           "id": "9664895",
@@ -40739,7 +40706,7 @@
           "totalCount": 1738,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 145
+          "dueToday": 137
         },
         {
           "id": "8983851",
@@ -40750,18 +40717,7 @@
           "totalCount": 2473,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 983
-        },
-        {
-          "id": "8260191",
-          "name": "Words for Japanese Basics",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 507,
-          "totalCount": 507,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 10
+          "dueToday": 981
         },
         {
           "id": "8375655",
@@ -40772,7 +40728,7 @@
           "totalCount": 1074,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 45
+          "dueToday": 4
         },
         {
           "id": "7932506",
@@ -40783,7 +40739,7 @@
           "totalCount": 685,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 18
+          "dueToday": 13
         },
         {
           "id": "9813776",
@@ -40794,7 +40750,7 @@
           "totalCount": 2386,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 276
+          "dueToday": 262
         },
         {
           "id": "9216681",
@@ -40949,6 +40905,50 @@
           "newToday": 0,
           "newThisWeek": 0,
           "dueToday": 37
+        },
+        {
+          "id": "8260190",
+          "name": "Hiragana",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 104,
+          "totalCount": 104,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 0
+        },
+        {
+          "id": "8187284",
+          "name": "Katakana",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 104,
+          "totalCount": 104,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 0
+        },
+        {
+          "id": "9179005",
+          "name": "Mining",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 181,
+          "totalCount": 181,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 0
+        },
+        {
+          "id": "8260191",
+          "name": "Words for Japanese Basics",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 507,
+          "totalCount": 507,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 0
         },
         {
           "id": "8376486",
