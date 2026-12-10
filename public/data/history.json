@@ -40965,11 +40965,11 @@
     },
     {
       "date": "2026-12-10",
-      "capturedAt": "2026-12-10T09:59:49.708Z",
-      "adventureLevel": 255,
+      "capturedAt": "2026-12-10T15:17:33.992Z",
+      "adventureLevel": 256,
       "studiedToday": {
-        "all": 299,
-        "vocab": 297,
+        "all": 875,
+        "vocab": 873,
         "kanji": 2,
         "grammar": 0,
         "sent": 0,
@@ -40977,8 +40977,8 @@
         "aconj": 0
       },
       "studiedTotal": {
-        "all": 7055,
-        "vocab": 5190,
+        "all": 7070,
+        "vocab": 5205,
         "kanji": 672,
         "grammar": 234,
         "sent": 959
@@ -41034,7 +41034,7 @@
           "totalCount": 1738,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 144
+          "dueToday": 106
         },
         {
           "id": "8983851",
@@ -41045,7 +41045,7 @@
           "totalCount": 2473,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 1001
+          "dueToday": 440
         },
         {
           "id": "9813776",
@@ -41056,7 +41056,7 @@
           "totalCount": 2386,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 251
+          "dueToday": 121
         },
         {
           "id": "9216681",
@@ -41074,11 +41074,11 @@
           "name": "Kanji for Mining",
           "booktype": "kanji",
           "isFrozen": false,
-          "studiedCount": 163,
-          "totalCount": 205,
+          "studiedCount": 175,
+          "totalCount": 224,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 97
+          "dueToday": 103
         },
         {
           "id": "9710674",
@@ -41228,10 +41228,10 @@
           "name": "Mining",
           "booktype": "vocab",
           "isFrozen": false,
-          "studiedCount": 181,
-          "totalCount": 181,
-          "newToday": 0,
-          "newThisWeek": 0,
+          "studiedCount": 197,
+          "totalCount": 197,
+          "newToday": 15,
+          "newThisWeek": 15,
           "dueToday": 0
         },
         {
