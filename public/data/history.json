@@ -41304,14 +41304,14 @@
     },
     {
       "date": "2026-12-11",
-      "capturedAt": "2026-12-11T10:51:43.390Z",
+      "capturedAt": "2026-12-11T16:18:16.103Z",
       "adventureLevel": 258,
       "studiedToday": {
-        "all": 384,
-        "vocab": 381,
-        "kanji": 3,
+        "all": 586,
+        "vocab": 581,
+        "kanji": 4,
         "grammar": 0,
-        "sent": 0,
+        "sent": 1,
         "conj": 0,
         "aconj": 0
       },
@@ -41370,7 +41370,7 @@
           "booktype": "vocab",
           "isFrozen": false,
           "studiedCount": 218,
-          "totalCount": 219,
+          "totalCount": 220,
           "newToday": 17,
           "newThisWeek": 17,
           "dueToday": 0
@@ -41384,7 +41384,7 @@
           "totalCount": 1738,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 101
+          "dueToday": 90
         },
         {
           "id": "8983851",
@@ -41395,7 +41395,7 @@
           "totalCount": 2473,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 474
+          "dueToday": 274
         },
         {
           "id": "9813776",
@@ -41406,7 +41406,7 @@
           "totalCount": 2386,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 142
+          "dueToday": 91
         },
         {
           "id": "9216681",
@@ -41428,7 +41428,7 @@
           "totalCount": 253,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 112
+          "dueToday": 111
         },
         {
           "id": "9710674",
@@ -41440,17 +41440,6 @@
           "newToday": 0,
           "newThisWeek": 0,
           "dueToday": 25
-        },
-        {
-          "id": "8277523",
-          "name": "Pre-Intermediate Kanji (N4)",
-          "booktype": "kanji",
-          "isFrozen": false,
-          "studiedCount": 168,
-          "totalCount": 168,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 1
         },
         {
           "id": "9814047",
@@ -41528,17 +41517,6 @@
           "newToday": 0,
           "newThisWeek": 0,
           "dueToday": 112
-        },
-        {
-          "id": "9178698",
-          "name": "Pre-Intermediate Sentences (N4)",
-          "booktype": "sent",
-          "isFrozen": false,
-          "studiedCount": 158,
-          "totalCount": 158,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 1
         },
         {
           "id": "9066023",
@@ -41629,12 +41607,34 @@
           "dueToday": 0
         },
         {
+          "id": "8277523",
+          "name": "Pre-Intermediate Kanji (N4)",
+          "booktype": "kanji",
+          "isFrozen": false,
+          "studiedCount": 168,
+          "totalCount": 168,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 0
+        },
+        {
           "id": "8376486",
           "name": "Beginner Sentences (N5)",
           "booktype": "sent",
           "isFrozen": false,
           "studiedCount": 672,
           "totalCount": 672,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 0
+        },
+        {
+          "id": "9178698",
+          "name": "Pre-Intermediate Sentences (N4)",
+          "booktype": "sent",
+          "isFrozen": false,
+          "studiedCount": 158,
+          "totalCount": 158,
           "newToday": 0,
           "newThisWeek": 0,
           "dueToday": 0
