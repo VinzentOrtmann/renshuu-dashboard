@@ -41643,11 +41643,11 @@
     },
     {
       "date": "2026-12-12",
-      "capturedAt": "2026-12-12T10:58:47.779Z",
-      "adventureLevel": 258,
+      "capturedAt": "2026-12-12T15:32:06.955Z",
+      "adventureLevel": 259,
       "studiedToday": {
-        "all": 97,
-        "vocab": 97,
+        "all": 324,
+        "vocab": 324,
         "kanji": 0,
         "grammar": 0,
         "sent": 0,
@@ -41655,8 +41655,8 @@
         "aconj": 0
       },
       "studiedTotal": {
-        "all": 7092,
-        "vocab": 5227,
+        "all": 7112,
+        "vocab": 5247,
         "kanji": 672,
         "grammar": 234,
         "sent": 959
@@ -41704,28 +41704,6 @@
       },
       "schedules": [
         {
-          "id": "9501014",
-          "name": "Kaishi1.5K",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 1479,
-          "totalCount": 1479,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 70
-        },
-        {
-          "id": "9179005",
-          "name": "Mining",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 218,
-          "totalCount": 240,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 56
-        },
-        {
           "id": "9664895",
           "name": "Pre-Advanced Words (N2)",
           "booktype": "vocab",
@@ -41734,7 +41712,7 @@
           "totalCount": 1738,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 123
+          "dueToday": 113
         },
         {
           "id": "8983851",
@@ -41745,18 +41723,7 @@
           "totalCount": 2473,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 759
-        },
-        {
-          "id": "8375655",
-          "name": "Words for Pre-Intermediate",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 1074,
-          "totalCount": 1074,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 5
+          "dueToday": 631
         },
         {
           "id": "9813776",
@@ -41767,7 +41734,7 @@
           "totalCount": 2386,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 231
+          "dueToday": 177
         },
         {
           "id": "9216681",
@@ -41785,11 +41752,11 @@
           "name": "Kanji for Mining",
           "booktype": "kanji",
           "isFrozen": false,
-          "studiedCount": 193,
-          "totalCount": 253,
+          "studiedCount": 205,
+          "totalCount": 276,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 116
+          "dueToday": 125
         },
         {
           "id": "7932508",
@@ -41935,6 +41902,17 @@
           "dueToday": 0
         },
         {
+          "id": "9501014",
+          "name": "Kaishi1.5K",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 1479,
+          "totalCount": 1479,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 0
+        },
+        {
           "id": "8187284",
           "name": "Katakana",
           "booktype": "vocab",
@@ -41946,12 +41924,34 @@
           "dueToday": 0
         },
         {
+          "id": "9179005",
+          "name": "Mining",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 239,
+          "totalCount": 240,
+          "newToday": 20,
+          "newThisWeek": 20,
+          "dueToday": 0
+        },
+        {
           "id": "8260191",
           "name": "Words for Japanese Basics",
           "booktype": "vocab",
           "isFrozen": false,
           "studiedCount": 507,
           "totalCount": 507,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 0
+        },
+        {
+          "id": "8375655",
+          "name": "Words for Pre-Intermediate",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 1074,
+          "totalCount": 1074,
           "newToday": 0,
           "newThisWeek": 0,
           "dueToday": 0
