@@ -41982,11 +41982,11 @@
     },
     {
       "date": "2026-12-13",
-      "capturedAt": "2026-12-13T09:03:57.682Z",
+      "capturedAt": "2026-12-13T14:21:44.228Z",
       "adventureLevel": 260,
       "studiedToday": {
-        "all": 41,
-        "vocab": 41,
+        "all": 69,
+        "vocab": 69,
         "kanji": 0,
         "grammar": 0,
         "sent": 0,
@@ -41994,8 +41994,8 @@
         "aconj": 0
       },
       "studiedTotal": {
-        "all": 7112,
-        "vocab": 5247,
+        "all": 7114,
+        "vocab": 5249,
         "kanji": 672,
         "grammar": 234,
         "sent": 959
@@ -42047,11 +42047,11 @@
           "name": "Mining",
           "booktype": "vocab",
           "isFrozen": false,
-          "studiedCount": 238,
+          "studiedCount": 240,
           "totalCount": 240,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 72
+          "newToday": 2,
+          "newThisWeek": 2,
+          "dueToday": 58
         },
         {
           "id": "9664895",
@@ -42074,17 +42074,6 @@
           "newToday": 0,
           "newThisWeek": 0,
           "dueToday": 536
-        },
-        {
-          "id": "8375655",
-          "name": "Words for Pre-Intermediate",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 1074,
-          "totalCount": 1074,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 11
         },
         {
           "id": "9813776",
@@ -42280,6 +42269,17 @@
           "isFrozen": false,
           "studiedCount": 507,
           "totalCount": 507,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 0
+        },
+        {
+          "id": "8375655",
+          "name": "Words for Pre-Intermediate",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 1074,
+          "totalCount": 1074,
           "newToday": 0,
           "newThisWeek": 0,
           "dueToday": 0
