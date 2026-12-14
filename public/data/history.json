@@ -42321,11 +42321,11 @@
     },
     {
       "date": "2026-12-14",
-      "capturedAt": "2026-12-14T09:28:37.763Z",
+      "capturedAt": "2026-12-14T15:31:16.969Z",
       "adventureLevel": 261,
       "studiedToday": {
-        "all": 171,
-        "vocab": 171,
+        "all": 693,
+        "vocab": 693,
         "kanji": 0,
         "grammar": 0,
         "sent": 0,
@@ -42333,8 +42333,8 @@
         "aconj": 0
       },
       "studiedTotal": {
-        "all": 7114,
-        "vocab": 5249,
+        "all": 7147,
+        "vocab": 5282,
         "kanji": 672,
         "grammar": 234,
         "sent": 959
@@ -42386,33 +42386,11 @@
           "name": "Pre-Advanced Words (N2)",
           "booktype": "vocab",
           "isFrozen": false,
-          "studiedCount": 383,
+          "studiedCount": 389,
           "totalCount": 1738,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 103
-        },
-        {
-          "id": "8983851",
-          "name": "Words for Intermediate",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 2473,
-          "totalCount": 2473,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 469
-        },
-        {
-          "id": "9813776",
-          "name": "できる日本語中級",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 1048,
-          "totalCount": 2386,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 151
+          "newToday": 3,
+          "newThisWeek": 3,
+          "dueToday": 51
         },
         {
           "id": "9216681",
@@ -42602,6 +42580,17 @@
           "dueToday": 0
         },
         {
+          "id": "8983851",
+          "name": "Words for Intermediate",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 2473,
+          "totalCount": 2473,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 0
+        },
+        {
           "id": "8260191",
           "name": "Words for Japanese Basics",
           "booktype": "vocab",
@@ -42632,6 +42621,17 @@
           "totalCount": 685,
           "newToday": 0,
           "newThisWeek": 0,
+          "dueToday": 0
+        },
+        {
+          "id": "9813776",
+          "name": "できる日本語中級",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 1058,
+          "totalCount": 2386,
+          "newToday": 10,
+          "newThisWeek": 10,
           "dueToday": 0
         },
         {
