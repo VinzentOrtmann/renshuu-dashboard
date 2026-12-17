@@ -43338,11 +43338,11 @@
     },
     {
       "date": "2026-12-17",
-      "capturedAt": "2026-12-17T02:52:41.637Z",
+      "capturedAt": "2026-12-17T10:37:12.234Z",
       "adventureLevel": 263,
       "studiedToday": {
-        "all": 0,
-        "vocab": 0,
+        "all": 64,
+        "vocab": 64,
         "kanji": 0,
         "grammar": 0,
         "sent": 0,
@@ -43407,18 +43407,7 @@
           "totalCount": 1479,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 72
-        },
-        {
-          "id": "8187284",
-          "name": "Katakana",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 104,
-          "totalCount": 104,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 1
+          "dueToday": 12
         },
         {
           "id": "9179005",
@@ -43440,7 +43429,7 @@
           "totalCount": 1738,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 160
+          "dueToday": 159
         },
         {
           "id": "8983851",
@@ -43451,18 +43440,7 @@
           "totalCount": 2473,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 1028
-        },
-        {
-          "id": "8260191",
-          "name": "Words for Japanese Basics",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 507,
-          "totalCount": 507,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 8
+          "dueToday": 1006
         },
         {
           "id": "8375655",
@@ -43473,7 +43451,7 @@
           "totalCount": 1074,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 54
+          "dueToday": 34
         },
         {
           "id": "7932506",
@@ -43484,7 +43462,7 @@
           "totalCount": 685,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 25
+          "dueToday": 19
         },
         {
           "id": "9813776",
@@ -43495,7 +43473,7 @@
           "totalCount": 2386,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 269
+          "dueToday": 247
         },
         {
           "id": "9216681",
@@ -43669,6 +43647,28 @@
           "isFrozen": false,
           "studiedCount": 104,
           "totalCount": 104,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 0
+        },
+        {
+          "id": "8187284",
+          "name": "Katakana",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 104,
+          "totalCount": 104,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 0
+        },
+        {
+          "id": "8260191",
+          "name": "Words for Japanese Basics",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 507,
+          "totalCount": 507,
           "newToday": 0,
           "newThisWeek": 0,
           "dueToday": 0
