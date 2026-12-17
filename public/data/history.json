@@ -43338,11 +43338,11 @@
     },
     {
       "date": "2026-12-17",
-      "capturedAt": "2026-12-17T10:37:12.234Z",
+      "capturedAt": "2026-12-17T16:57:56.549Z",
       "adventureLevel": 263,
       "studiedToday": {
-        "all": 64,
-        "vocab": 64,
+        "all": 290,
+        "vocab": 290,
         "kanji": 0,
         "grammar": 0,
         "sent": 0,
@@ -43399,17 +43399,6 @@
       },
       "schedules": [
         {
-          "id": "9501014",
-          "name": "Kaishi1.5K",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 1479,
-          "totalCount": 1479,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 12
-        },
-        {
           "id": "9179005",
           "name": "Mining",
           "booktype": "vocab",
@@ -43418,7 +43407,7 @@
           "totalCount": 277,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 110
+          "dueToday": 108
         },
         {
           "id": "9664895",
@@ -43429,7 +43418,7 @@
           "totalCount": 1738,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 159
+          "dueToday": 149
         },
         {
           "id": "8983851",
@@ -43440,7 +43429,7 @@
           "totalCount": 2473,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 1006
+          "dueToday": 797
         },
         {
           "id": "8375655",
@@ -43451,7 +43440,7 @@
           "totalCount": 1074,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 34
+          "dueToday": 30
         },
         {
           "id": "7932506",
@@ -43462,7 +43451,7 @@
           "totalCount": 685,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 19
+          "dueToday": 4
         },
         {
           "id": "9813776",
@@ -43473,7 +43462,7 @@
           "totalCount": 2386,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 247
+          "dueToday": 208
         },
         {
           "id": "9216681",
@@ -43647,6 +43636,17 @@
           "isFrozen": false,
           "studiedCount": 104,
           "totalCount": 104,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 0
+        },
+        {
+          "id": "9501014",
+          "name": "Kaishi1.5K",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 1479,
+          "totalCount": 1479,
           "newToday": 0,
           "newThisWeek": 0,
           "dueToday": 0
