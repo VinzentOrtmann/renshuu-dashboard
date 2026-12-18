@@ -43677,11 +43677,11 @@
     },
     {
       "date": "2026-12-18",
-      "capturedAt": "2026-12-18T14:26:56.330Z",
+      "capturedAt": "2026-12-18T19:18:38.995Z",
       "adventureLevel": 265,
       "studiedToday": {
-        "all": 209,
-        "vocab": 209,
+        "all": 245,
+        "vocab": 245,
         "kanji": 0,
         "grammar": 0,
         "sent": 0,
@@ -43757,7 +43757,7 @@
           "totalCount": 1738,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 145
+          "dueToday": 141
         },
         {
           "id": "8983851",
@@ -43768,7 +43768,7 @@
           "totalCount": 2473,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 684
+          "dueToday": 648
         },
         {
           "id": "9813776",
@@ -43779,7 +43779,7 @@
           "totalCount": 2386,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 193
+          "dueToday": 182
         },
         {
           "id": "9216681",
