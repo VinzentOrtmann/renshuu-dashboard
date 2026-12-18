@@ -43677,7 +43677,7 @@
     },
     {
       "date": "2026-12-18",
-      "capturedAt": "2026-12-18T00:25:27.616Z",
+      "capturedAt": "2026-12-18T01:01:16.264Z",
       "adventureLevel": 264,
       "studiedToday": {
         "all": 0,
@@ -43757,7 +43757,7 @@
           "totalCount": 1738,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 122
+          "dueToday": 118
         },
         {
           "id": "8983851",
@@ -43768,7 +43768,7 @@
           "totalCount": 2473,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 466
+          "dueToday": 437
         },
         {
           "id": "9813776",
@@ -43779,7 +43779,7 @@
           "totalCount": 2386,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 136
+          "dueToday": 127
         },
         {
           "id": "9216681",
