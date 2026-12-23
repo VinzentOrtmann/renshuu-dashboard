@@ -45372,11 +45372,11 @@
     },
     {
       "date": "2026-12-23",
-      "capturedAt": "2026-12-23T16:01:28.232Z",
-      "adventureLevel": 270,
+      "capturedAt": "2026-12-23T21:38:11.307Z",
+      "adventureLevel": 271,
       "studiedToday": {
-        "all": 679,
-        "vocab": 679,
+        "all": 1050,
+        "vocab": 1050,
         "kanji": 0,
         "grammar": 0,
         "sent": 0,
@@ -45384,8 +45384,8 @@
         "aconj": 0
       },
       "studiedTotal": {
-        "all": 7196,
-        "vocab": 5331,
+        "all": 7233,
+        "vocab": 5368,
         "kanji": 672,
         "grammar": 234,
         "sent": 959
@@ -45437,44 +45437,11 @@
           "name": "Mining",
           "booktype": "vocab",
           "isFrozen": false,
-          "studiedCount": 260,
+          "studiedCount": 280,
           "totalCount": 280,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 129
-        },
-        {
-          "id": "9664895",
-          "name": "Pre-Advanced Words (N2)",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 399,
-          "totalCount": 1738,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 104
-        },
-        {
-          "id": "8983851",
-          "name": "Words for Intermediate",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 2473,
-          "totalCount": 2473,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 88
-        },
-        {
-          "id": "9813776",
-          "name": "できる日本語中級",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 1104,
-          "totalCount": 2386,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 75
+          "newToday": 19,
+          "newThisWeek": 19,
+          "dueToday": 11
         },
         {
           "id": "9216681",
@@ -45492,11 +45459,11 @@
           "name": "Kanji for Mining",
           "booktype": "kanji",
           "isFrozen": false,
-          "studiedCount": 217,
-          "totalCount": 298,
+          "studiedCount": 225,
+          "totalCount": 322,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 134
+          "dueToday": 137
         },
         {
           "id": "7932508",
@@ -45653,6 +45620,28 @@
           "dueToday": 0
         },
         {
+          "id": "9664895",
+          "name": "Pre-Advanced Words (N2)",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 407,
+          "totalCount": 1738,
+          "newToday": 6,
+          "newThisWeek": 6,
+          "dueToday": 0
+        },
+        {
+          "id": "8983851",
+          "name": "Words for Intermediate",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 2473,
+          "totalCount": 2473,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 0
+        },
+        {
           "id": "8260191",
           "name": "Words for Japanese Basics",
           "booktype": "vocab",
@@ -45683,6 +45672,17 @@
           "totalCount": 685,
           "newToday": 0,
           "newThisWeek": 0,
+          "dueToday": 0
+        },
+        {
+          "id": "9813776",
+          "name": "できる日本語中級",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 1116,
+          "totalCount": 2386,
+          "newToday": 10,
+          "newThisWeek": 10,
           "dueToday": 0
         },
         {
