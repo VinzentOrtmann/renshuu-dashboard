@@ -45711,11 +45711,11 @@
     },
     {
       "date": "2026-12-24",
-      "capturedAt": "2026-12-24T16:52:21.992Z",
+      "capturedAt": "2026-12-24T22:13:10.625Z",
       "adventureLevel": 271,
       "studiedToday": {
-        "all": 91,
-        "vocab": 91,
+        "all": 131,
+        "vocab": 131,
         "kanji": 0,
         "grammar": 0,
         "sent": 0,
@@ -45772,17 +45772,6 @@
       },
       "schedules": [
         {
-          "id": "9179005",
-          "name": "Mining",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 280,
-          "totalCount": 280,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 29
-        },
-        {
           "id": "9664895",
           "name": "Pre-Advanced Words (N2)",
           "booktype": "vocab",
@@ -45802,7 +45791,7 @@
           "totalCount": 2473,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 350
+          "dueToday": 335
         },
         {
           "id": "9813776",
@@ -45813,7 +45802,7 @@
           "totalCount": 2386,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 142
+          "dueToday": 139
         },
         {
           "id": "9216681",
@@ -45987,6 +45976,17 @@
           "isFrozen": false,
           "studiedCount": 104,
           "totalCount": 104,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 0
+        },
+        {
+          "id": "9179005",
+          "name": "Mining",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 280,
+          "totalCount": 280,
           "newToday": 0,
           "newThisWeek": 0,
           "dueToday": 0
