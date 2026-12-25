@@ -46050,11 +46050,11 @@
     },
     {
       "date": "2026-12-25",
-      "capturedAt": "2026-12-25T16:53:06.020Z",
+      "capturedAt": "2026-12-25T22:13:00.056Z",
       "adventureLevel": 272,
       "studiedToday": {
-        "all": 133,
-        "vocab": 133,
+        "all": 242,
+        "vocab": 242,
         "kanji": 0,
         "grammar": 0,
         "sent": 0,
@@ -46062,8 +46062,8 @@
         "aconj": 0
       },
       "studiedTotal": {
-        "all": 7254,
-        "vocab": 5389,
+        "all": 7262,
+        "vocab": 5397,
         "kanji": 672,
         "grammar": 234,
         "sent": 959
@@ -46115,11 +46115,11 @@
           "name": "Pre-Advanced Words (N2)",
           "booktype": "vocab",
           "isFrozen": false,
-          "studiedCount": 410,
+          "studiedCount": 412,
           "totalCount": 1738,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 114
+          "dueToday": 107
         },
         {
           "id": "8983851",
@@ -46130,18 +46130,18 @@
           "totalCount": 2473,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 611
+          "dueToday": 528
         },
         {
           "id": "9813776",
           "name": "できる日本語中級",
           "booktype": "vocab",
           "isFrozen": false,
-          "studiedCount": 1136,
+          "studiedCount": 1144,
           "totalCount": 2386,
-          "newToday": 2,
-          "newThisWeek": 2,
-          "dueToday": 225
+          "newToday": 10,
+          "newThisWeek": 10,
+          "dueToday": 184
         },
         {
           "id": "9216681",
