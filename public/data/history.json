@@ -46389,7 +46389,7 @@
     },
     {
       "date": "2026-12-26",
-      "capturedAt": "2026-12-26T01:04:05.891Z",
+      "capturedAt": "2026-12-26T02:40:01.167Z",
       "adventureLevel": 272,
       "studiedToday": {
         "all": 0,
@@ -46441,7 +46441,7 @@
         }
       },
       "dayStreaks": {
-        "vocab": 204,
+        "vocab": 205,
         "kanji": 0,
         "grammar": 0,
         "sent": 0,
@@ -46449,6 +46449,28 @@
         "aconj": 0
       },
       "schedules": [
+        {
+          "id": "9501014",
+          "name": "Kaishi1.5K",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 1479,
+          "totalCount": 1479,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 55
+        },
+        {
+          "id": "9179005",
+          "name": "Mining",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 281,
+          "totalCount": 281,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 32
+        },
         {
           "id": "9664895",
           "name": "Pre-Advanced Words (N2)",
@@ -46458,7 +46480,7 @@
           "totalCount": 1738,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 98
+          "dueToday": 138
         },
         {
           "id": "8983851",
@@ -46469,7 +46491,40 @@
           "totalCount": 2473,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 399
+          "dueToday": 835
+        },
+        {
+          "id": "8260191",
+          "name": "Words for Japanese Basics",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 507,
+          "totalCount": 507,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 13
+        },
+        {
+          "id": "8375655",
+          "name": "Words for Pre-Intermediate",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 1074,
+          "totalCount": 1074,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 13
+        },
+        {
+          "id": "7932506",
+          "name": "Wörter für Japanisch-Anfänger",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 685,
+          "totalCount": 685,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 4
         },
         {
           "id": "9813776",
@@ -46478,9 +46533,9 @@
           "isFrozen": false,
           "studiedCount": 1144,
           "totalCount": 2386,
-          "newToday": 10,
-          "newThisWeek": 10,
-          "dueToday": 153
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 307
         },
         {
           "id": "9216681",
@@ -46491,7 +46546,7 @@
           "totalCount": 379,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 256
+          "dueToday": 277
         },
         {
           "id": "9179012",
@@ -46502,7 +46557,7 @@
           "totalCount": 323,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 109
+          "dueToday": 118
         },
         {
           "id": "9710674",
@@ -46524,7 +46579,7 @@
           "totalCount": 832,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 247
+          "dueToday": 266
         },
         {
           "id": "8983957",
@@ -46590,7 +46645,7 @@
           "totalCount": 158,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 4
+          "dueToday": 7
         },
         {
           "id": "9066023",
@@ -46615,67 +46670,12 @@
           "dueToday": 0
         },
         {
-          "id": "9501014",
-          "name": "Kaishi1.5K",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 1479,
-          "totalCount": 1479,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 0
-        },
-        {
           "id": "8187284",
           "name": "Katakana",
           "booktype": "vocab",
           "isFrozen": false,
           "studiedCount": 104,
           "totalCount": 104,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 0
-        },
-        {
-          "id": "9179005",
-          "name": "Mining",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 281,
-          "totalCount": 281,
-          "newToday": 1,
-          "newThisWeek": 1,
-          "dueToday": 0
-        },
-        {
-          "id": "8260191",
-          "name": "Words for Japanese Basics",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 507,
-          "totalCount": 507,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 0
-        },
-        {
-          "id": "8375655",
-          "name": "Words for Pre-Intermediate",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 1074,
-          "totalCount": 1074,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 0
-        },
-        {
-          "id": "7932506",
-          "name": "Wörter für Japanisch-Anfänger",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 685,
-          "totalCount": 685,
           "newToday": 0,
           "newThisWeek": 0,
           "dueToday": 0
