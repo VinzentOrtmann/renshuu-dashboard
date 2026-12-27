@@ -46728,7 +46728,7 @@
     },
     {
       "date": "2026-12-27",
-      "capturedAt": "2026-12-27T00:35:34.908Z",
+      "capturedAt": "2026-12-27T06:39:41.688Z",
       "adventureLevel": 274,
       "studiedToday": {
         "all": 0,
@@ -46740,8 +46740,8 @@
         "aconj": 0
       },
       "studiedTotal": {
-        "all": 7323,
-        "vocab": 5441,
+        "all": 7326,
+        "vocab": 5444,
         "kanji": 689,
         "grammar": 234,
         "sent": 959
@@ -46780,8 +46780,8 @@
         }
       },
       "dayStreaks": {
-        "vocab": 205,
-        "kanji": 0,
+        "vocab": 206,
+        "kanji": 1,
         "grammar": 0,
         "sent": 0,
         "conj": 0,
@@ -46789,15 +46789,37 @@
       },
       "schedules": [
         {
+          "id": "8260190",
+          "name": "Hiragana",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 104,
+          "totalCount": 104,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 1
+        },
+        {
+          "id": "9501014",
+          "name": "Kaishi1.5K",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 1479,
+          "totalCount": 1479,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 62
+        },
+        {
           "id": "9179005",
           "name": "Mining",
           "booktype": "vocab",
           "isFrozen": false,
           "studiedCount": 282,
           "totalCount": 283,
-          "newToday": 1,
-          "newThisWeek": 1,
-          "dueToday": 0
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 52
         },
         {
           "id": "9664895",
@@ -46808,7 +46830,7 @@
           "totalCount": 1738,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 77
+          "dueToday": 146
         },
         {
           "id": "8983851",
@@ -46819,18 +46841,73 @@
           "totalCount": 2473,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 75
+          "dueToday": 424
+        },
+        {
+          "id": "8260191",
+          "name": "Words for Japanese Basics",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 507,
+          "totalCount": 507,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 11
+        },
+        {
+          "id": "8375655",
+          "name": "Words for Pre-Intermediate",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 1074,
+          "totalCount": 1074,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 17
+        },
+        {
+          "id": "7932506",
+          "name": "Wörter für Japanisch-Anfänger",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 685,
+          "totalCount": 685,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 8
         },
         {
           "id": "9813776",
           "name": "できる日本語中級",
           "booktype": "vocab",
           "isFrozen": false,
-          "studiedCount": 1158,
+          "studiedCount": 1161,
           "totalCount": 2386,
-          "newToday": 7,
-          "newThisWeek": 7,
-          "dueToday": 79
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 179
+        },
+        {
+          "id": "10372307",
+          "name": "漢字検定9",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 419,
+          "totalCount": 574,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 46
+        },
+        {
+          "id": "10372301",
+          "name": "漢字検定10",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 270,
+          "totalCount": 357,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 38
         },
         {
           "id": "9216681",
@@ -46841,7 +46918,7 @@
           "totalCount": 379,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 245
+          "dueToday": 262
         },
         {
           "id": "9179012",
@@ -46852,7 +46929,7 @@
           "totalCount": 324,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 105
+          "dueToday": 110
         },
         {
           "id": "9710674",
@@ -46863,7 +46940,7 @@
           "totalCount": 359,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 25
+          "dueToday": 39
         },
         {
           "id": "8277523",
@@ -46885,7 +46962,18 @@
           "totalCount": 832,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 249
+          "dueToday": 272
+        },
+        {
+          "id": "10372308",
+          "name": "漢字検定9",
+          "booktype": "kanji",
+          "isFrozen": false,
+          "studiedCount": 150,
+          "totalCount": 160,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 27
         },
         {
           "id": "10372306",
@@ -46894,9 +46982,9 @@
           "isFrozen": false,
           "studiedCount": 80,
           "totalCount": 80,
-          "newToday": 7,
-          "newThisWeek": 7,
-          "dueToday": 2
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 7
         },
         {
           "id": "8983957",
@@ -46929,7 +47017,7 @@
           "totalCount": 138,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 122
+          "dueToday": 123
         },
         {
           "id": "9814051",
@@ -46962,7 +47050,7 @@
           "totalCount": 158,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 7
+          "dueToday": 9
         },
         {
           "id": "9066023",
@@ -46976,28 +47064,6 @@
           "dueToday": 37
         },
         {
-          "id": "8260190",
-          "name": "Hiragana",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 104,
-          "totalCount": 104,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 0
-        },
-        {
-          "id": "9501014",
-          "name": "Kaishi1.5K",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 1480,
-          "totalCount": 1479,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 0
-        },
-        {
           "id": "8187284",
           "name": "Katakana",
           "booktype": "vocab",
@@ -47009,61 +47075,6 @@
           "dueToday": 0
         },
         {
-          "id": "8260191",
-          "name": "Words for Japanese Basics",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 507,
-          "totalCount": 507,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 0
-        },
-        {
-          "id": "8375655",
-          "name": "Words for Pre-Intermediate",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 1074,
-          "totalCount": 1074,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 0
-        },
-        {
-          "id": "7932506",
-          "name": "Wörter für Japanisch-Anfänger",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 686,
-          "totalCount": 685,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 0
-        },
-        {
-          "id": "10372307",
-          "name": "漢字検定9",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 419,
-          "totalCount": 574,
-          "newToday": 10,
-          "newThisWeek": 10,
-          "dueToday": 0
-        },
-        {
-          "id": "10372301",
-          "name": "漢字検定10",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 270,
-          "totalCount": 357,
-          "newToday": 20,
-          "newThisWeek": 20,
-          "dueToday": 0
-        },
-        {
           "id": "7932508",
           "name": "Kanji für Anfänger (N5)",
           "booktype": "kanji",
@@ -47072,17 +47083,6 @@
           "totalCount": 80,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 0
-        },
-        {
-          "id": "10372308",
-          "name": "漢字検定9",
-          "booktype": "kanji",
-          "isFrozen": false,
-          "studiedCount": 150,
-          "totalCount": 160,
-          "newToday": 10,
-          "newThisWeek": 10,
           "dueToday": 0
         },
         {
