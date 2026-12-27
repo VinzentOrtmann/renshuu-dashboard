@@ -46728,7 +46728,7 @@
     },
     {
       "date": "2026-12-27",
-      "capturedAt": "2026-12-27T00:09:06.677Z",
+      "capturedAt": "2026-12-27T00:35:34.908Z",
       "adventureLevel": 274,
       "studiedToday": {
         "all": 0,
@@ -46740,8 +46740,8 @@
         "aconj": 0
       },
       "studiedTotal": {
-        "all": 7303,
-        "vocab": 5421,
+        "all": 7323,
+        "vocab": 5441,
         "kanji": 689,
         "grammar": 234,
         "sent": 959
@@ -46789,15 +46789,26 @@
       },
       "schedules": [
         {
+          "id": "9179005",
+          "name": "Mining",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 282,
+          "totalCount": 283,
+          "newToday": 1,
+          "newThisWeek": 1,
+          "dueToday": 0
+        },
+        {
           "id": "9664895",
           "name": "Pre-Advanced Words (N2)",
           "booktype": "vocab",
           "isFrozen": false,
-          "studiedCount": 431,
+          "studiedCount": 436,
           "totalCount": 1738,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 94
+          "dueToday": 77
         },
         {
           "id": "8983851",
@@ -46808,29 +46819,18 @@
           "totalCount": 2473,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 192
+          "dueToday": 75
         },
         {
           "id": "9813776",
           "name": "できる日本語中級",
           "booktype": "vocab",
           "isFrozen": false,
-          "studiedCount": 1147,
+          "studiedCount": 1158,
           "totalCount": 2386,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 127
-        },
-        {
-          "id": "10372307",
-          "name": "漢字検定9",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 411,
-          "totalCount": 574,
-          "newToday": 2,
-          "newThisWeek": 2,
-          "dueToday": 13
+          "newToday": 7,
+          "newThisWeek": 7,
+          "dueToday": 79
         },
         {
           "id": "9216681",
@@ -47009,17 +47009,6 @@
           "dueToday": 0
         },
         {
-          "id": "9179005",
-          "name": "Mining",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 282,
-          "totalCount": 282,
-          "newToday": 1,
-          "newThisWeek": 1,
-          "dueToday": 0
-        },
-        {
           "id": "8260191",
           "name": "Words for Japanese Basics",
           "booktype": "vocab",
@@ -47050,6 +47039,17 @@
           "totalCount": 685,
           "newToday": 0,
           "newThisWeek": 0,
+          "dueToday": 0
+        },
+        {
+          "id": "10372307",
+          "name": "漢字検定9",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 419,
+          "totalCount": 574,
+          "newToday": 10,
+          "newThisWeek": 10,
           "dueToday": 0
         },
         {
