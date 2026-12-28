@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T11:33:01.604Z",
+  "generatedAt": "2026-12-28T12:50:19.012Z",
   "ceilings": {
     "vocab": {
       "n2": {
@@ -21,6 +21,14 @@
           "Intermediate Kanji (N3)"
         ]
       },
+      "n5": {
+        "total": 80,
+        "blocked": 0,
+        "ceilingPercent": 100,
+        "sources": [
+          "Kanji für Anfänger (N5)"
+        ]
+      },
       "n2": {
         "total": 359,
         "blocked": 0,
@@ -36,14 +44,6 @@
         "sources": [
           "Pre-Intermediate Kanji (N4)"
         ]
-      },
-      "n5": {
-        "total": 80,
-        "blocked": 0,
-        "ceilingPercent": 100,
-        "sources": [
-          "Kanji für Anfänger (N5)"
-        ]
       }
     },
     "grammar": {
@@ -57,14 +57,6 @@
       }
     },
     "sent": {
-      "n5": {
-        "total": 689,
-        "blocked": 17,
-        "ceilingPercent": 97,
-        "sources": [
-          "Beginner Sentences (N5)"
-        ]
-      },
       "n3": {
         "total": 196,
         "blocked": 0,
@@ -79,6 +71,14 @@
         "ceilingPercent": 98,
         "sources": [
           "Pre-Intermediate Sentences (N4)"
+        ]
+      },
+      "n5": {
+        "total": 689,
+        "blocked": 17,
+        "ceilingPercent": 97,
+        "sources": [
+          "Beginner Sentences (N5)"
         ]
       }
     }
