@@ -47111,8 +47111,8 @@
     },
     {
       "date": "2026-12-28",
-      "capturedAt": "2026-12-27T23:19:07.437Z",
-      "adventureLevel": 274,
+      "capturedAt": "2026-12-28T00:55:48.793Z",
+      "adventureLevel": 275,
       "studiedToday": {
         "all": 0,
         "vocab": 0,
@@ -47123,9 +47123,9 @@
         "aconj": 0
       },
       "studiedTotal": {
-        "all": 7374,
-        "vocab": 5492,
-        "kanji": 689,
+        "all": 7385,
+        "vocab": 5493,
+        "kanji": 699,
         "grammar": 234,
         "sent": 959
       },
@@ -47172,17 +47172,6 @@
       },
       "schedules": [
         {
-          "id": "9179005",
-          "name": "Mining",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 282,
-          "totalCount": 283,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 51
-        },
-        {
           "id": "9664895",
           "name": "Pre-Advanced Words (N2)",
           "booktype": "vocab",
@@ -47191,7 +47180,7 @@
           "totalCount": 1738,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 95
+          "dueToday": 88
         },
         {
           "id": "8983851",
@@ -47202,7 +47191,7 @@
           "totalCount": 2473,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 309
+          "dueToday": 159
         },
         {
           "id": "9813776",
@@ -47213,7 +47202,7 @@
           "totalCount": 2386,
           "newToday": 10,
           "newThisWeek": 10,
-          "dueToday": 106
+          "dueToday": 95
         },
         {
           "id": "9216681",
@@ -47224,29 +47213,29 @@
           "totalCount": 379,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 262
+          "dueToday": 246
         },
         {
           "id": "9179012",
           "name": "Kanji for Mining",
           "booktype": "kanji",
           "isFrozen": false,
-          "studiedCount": 226,
-          "totalCount": 324,
+          "studiedCount": 228,
+          "totalCount": 325,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 111
+          "dueToday": 106
         },
         {
           "id": "9710674",
           "name": "Pre-Advanced Kanji (N2)",
           "booktype": "kanji",
           "isFrozen": false,
-          "studiedCount": 40,
+          "studiedCount": 47,
           "totalCount": 359,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 39
+          "dueToday": 23
         },
         {
           "id": "8277523",
@@ -47257,40 +47246,18 @@
           "totalCount": 168,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 2
+          "dueToday": 1
         },
         {
           "id": "9814047",
           "name": "できる日本語中級",
           "booktype": "kanji",
           "isFrozen": false,
-          "studiedCount": 399,
+          "studiedCount": 403,
           "totalCount": 832,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 272
-        },
-        {
-          "id": "10372308",
-          "name": "漢字検定9",
-          "booktype": "kanji",
-          "isFrozen": false,
-          "studiedCount": 150,
-          "totalCount": 160,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 27
-        },
-        {
-          "id": "10372306",
-          "name": "漢字検定10",
-          "booktype": "kanji",
-          "isFrozen": false,
-          "studiedCount": 80,
-          "totalCount": 80,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 8
+          "dueToday": 250
         },
         {
           "id": "8983957",
@@ -47403,6 +47370,17 @@
           "dueToday": 0
         },
         {
+          "id": "9179005",
+          "name": "Mining",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 283,
+          "totalCount": 283,
+          "newToday": 1,
+          "newThisWeek": 1,
+          "dueToday": 0
+        },
+        {
           "id": "8260191",
           "name": "Words for Japanese Basics",
           "booktype": "vocab",
@@ -47460,6 +47438,28 @@
         {
           "id": "7932508",
           "name": "Kanji für Anfänger (N5)",
+          "booktype": "kanji",
+          "isFrozen": false,
+          "studiedCount": 80,
+          "totalCount": 80,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 0
+        },
+        {
+          "id": "10372308",
+          "name": "漢字検定9",
+          "booktype": "kanji",
+          "isFrozen": false,
+          "studiedCount": 160,
+          "totalCount": 160,
+          "newToday": 9,
+          "newThisWeek": 9,
+          "dueToday": 0
+        },
+        {
+          "id": "10372306",
+          "name": "漢字検定10",
           "booktype": "kanji",
           "isFrozen": false,
           "studiedCount": 80,
