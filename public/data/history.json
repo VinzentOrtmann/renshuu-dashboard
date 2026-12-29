@@ -28086,8 +28086,8 @@
       "capturedAt": "2026-11-02T06:54:48.952Z",
       "adventureLevel": 222,
       "studiedToday": {
-        "all": 0,
-        "vocab": 0,
+        "all": 152,
+        "vocab": 152,
         "kanji": 0,
         "grammar": 0,
         "sent": 0,
@@ -28418,15 +28418,17 @@
           "newThisWeek": 0,
           "dueToday": 0
         }
-      ]
+      ],
+      "source": "estimate",
+      "note": "Every run that saw this day read zero — the last distinct reading was 2026-11-02T06:54:48.952Z — so the session fell after them and renshuu's counter had reset by the next one. The day-streak kept climbing into 2026-11-03, so the day was studied. 152 is the median of comparable days in the 30 before it."
     },
     {
       "date": "2026-11-03",
       "capturedAt": "2026-11-03T02:52:29.217Z",
       "adventureLevel": 222,
       "studiedToday": {
-        "all": 0,
-        "vocab": 0,
+        "all": 152,
+        "vocab": 152,
         "kanji": 0,
         "grammar": 0,
         "sent": 0,
@@ -28757,7 +28759,9 @@
           "newThisWeek": 0,
           "dueToday": 0
         }
-      ]
+      ],
+      "source": "estimate",
+      "note": "Every run that saw this day read zero — the last distinct reading was 2026-11-03T02:52:29.217Z — so the session fell after them and renshuu's counter had reset by the next one. The day-streak kept climbing into 2026-11-04, so the day was studied. 152 is the median of comparable days in the 30 before it."
     },
     {
       "date": "2026-11-04",
@@ -29781,8 +29785,8 @@
       "capturedAt": "2026-11-07T07:02:05.294Z",
       "adventureLevel": 224,
       "studiedToday": {
-        "all": 0,
-        "vocab": 0,
+        "all": 155,
+        "vocab": 155,
         "kanji": 0,
         "grammar": 0,
         "sent": 0,
@@ -30113,7 +30117,9 @@
           "newThisWeek": 0,
           "dueToday": 0
         }
-      ]
+      ],
+      "source": "estimate",
+      "note": "Every run that saw this day read zero — the last distinct reading was 2026-11-07T07:02:05.294Z — so the session fell after them and renshuu's counter had reset by the next one. The day-streak kept climbing into 2026-11-08, so the day was studied. 155 is the median of comparable days in the 30 before it."
     },
     {
       "date": "2026-11-08",
@@ -34866,8 +34872,8 @@
       "capturedAt": "2026-11-22T18:04:34.613Z",
       "adventureLevel": 236,
       "studiedToday": {
-        "all": 0,
-        "vocab": 0,
+        "all": 152,
+        "vocab": 152,
         "kanji": 0,
         "grammar": 0,
         "sent": 0,
@@ -35198,7 +35204,9 @@
           "newThisWeek": 0,
           "dueToday": 0
         }
-      ]
+      ],
+      "source": "estimate",
+      "note": "Every run that saw this day read zero — the last distinct reading was 2026-11-22T18:04:34.613Z — so the session fell after them and renshuu's counter had reset by the next one. The day-streak kept climbing into 2026-11-23, so the day was studied. 152 is the median of comparable days in the 30 before it."
     },
     {
       "date": "2026-11-23",
@@ -47494,11 +47502,11 @@
     },
     {
       "date": "2026-12-29",
-      "capturedAt": "2026-12-29T14:00:12.500Z",
+      "capturedAt": "2026-12-29T14:36:06.370Z",
       "adventureLevel": 276,
       "studiedToday": {
-        "all": 74,
-        "vocab": 74,
+        "all": 129,
+        "vocab": 129,
         "kanji": 0,
         "grammar": 0,
         "sent": 0,
@@ -47563,7 +47571,7 @@
           "totalCount": 283,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 45
+          "dueToday": 12
         },
         {
           "id": "9664895",
@@ -47574,7 +47582,7 @@
           "totalCount": 1738,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 128
+          "dueToday": 126
         },
         {
           "id": "8983851",
@@ -47585,7 +47593,7 @@
           "totalCount": 2473,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 329
+          "dueToday": 305
         },
         {
           "id": "9813776",
@@ -47596,7 +47604,7 @@
           "totalCount": 2386,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 193
+          "dueToday": 190
         },
         {
           "id": "10372307",

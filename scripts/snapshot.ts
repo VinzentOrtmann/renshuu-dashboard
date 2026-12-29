@@ -32,6 +32,7 @@ import { createRenshuuClient, RenshuuApiError } from '../src/api/renshuu.ts'
 import { BADGE_THEMES, renderBadge } from './badge.ts'
 import type { BadgeThemeName } from './badge.ts'
 import { mergeSnapshot } from '../src/lib/archive.ts'
+import { fillUnobservedDays } from '../src/lib/backfill.ts'
 import { DEFAULT_DAY_START_HOUR, studyDate } from '../src/lib/studyDay.ts'
 import { HISTORY_VERSION } from '../src/types/history.ts'
 import type {
@@ -251,7 +252,20 @@ async function main() {
   const history = await readHistory()
   const { snapshots, action } = mergeSnapshot(history.snapshots, snapshot)
 
-  const updated = { version: HISTORY_VERSION, snapshots }
+  // A day the runs missed entirely records a zero it did not earn. Where
+  // renshuu's streak proves otherwise, fill it in — see src/lib/backfill.ts.
+  // This runs on every snapshot because yesterday only becomes judgeable once
+  // today exists to corroborate it.
+  const { snapshots: healed, filled } = fillUnobservedDays(snapshots)
+  for (const date of filled) {
+    const day = healed.find((s) => s.date === date)
+    console.log(
+      `Filled ${date}: never observed, but the streak shows it was studied. ` +
+        `Estimated ${day?.studiedToday.all}.`,
+    )
+  }
+
+  const updated = { version: HISTORY_VERSION, snapshots: healed }
 
   if (dryRun) {
     console.log(`\n--dry-run: nothing written. Merge action: ${action}.`)
@@ -259,14 +273,14 @@ async function main() {
     return
   }
 
-  if (action === 'unchanged') {
+  if (action === 'unchanged' && filled.length === 0) {
     // Nothing studied since the last run in this window. Leave the file alone
     // so the workflow sees a clean tree and skips the commit and the redeploy.
     console.log(`No change since the last run — ${date} left as it was.`)
     return
   }
 
-  if (action === 'rejected-lower') {
+  if (action === 'rejected-lower' && filled.length === 0) {
     // The counters have reset, so this reading belongs to a day other than the
     // one it was labelled with. Refusing it protects a completed day; the next
     // run, on the far side of the boundary, will file it correctly.
@@ -286,15 +300,20 @@ async function main() {
   await writeFile(HISTORY_PATH, contents, 'utf8')
 
   console.log(
-    action === 'replaced'
-      ? `Updated ${date} (${snapshots.length} days archived).`
-      : `Appended ${date} (${snapshots.length} days archived).`,
+    action === 'replaced' || action === 'appended'
+      ? `${action === 'replaced' ? 'Updated' : 'Appended'} ${date} ` +
+          `(${healed.length} days archived).`
+      : `Filled ${filled.length} earlier day(s); ${date} itself unchanged.`,
   )
 
   // Regenerate the badges from the archive we just wrote, so the embeddable
   // image can never disagree with the dashboard.
   for (const name of Object.keys(BADGE_THEMES) as BadgeThemeName[]) {
-    await writeFile(BADGE_PATHS[name], `${renderBadge(updated, name)}\n`, 'utf8')
+    await writeFile(
+      BADGE_PATHS[name],
+      `${renderBadge(updated, name)}\n`,
+      'utf8',
+    )
   }
   console.log('Wrote badge-light.svg and badge-dark.svg.')
 }

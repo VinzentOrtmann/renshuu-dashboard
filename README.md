@@ -217,9 +217,17 @@ Two things about it are non-obvious and worth preserving:
   snapshot's day start to 03:00 on that basis, corrupted two days of the
   archive. The evidence for midnight is in the archive itself: on 3 August 2026
   a run at 21:58 local read 255, and the next at 00:40 read 0.
-- **A day can hold an estimate.** When a session falls in a gap no run covered,
-  the entry may carry `source: "estimate"` and a note saying how the number was
-  arrived at. Nothing renders that flag — one filled-in day moves no total worth
+- **A day can hold an estimate, and fills itself in.** GitHub runs the workflow
+  about five times a day against the thirty-six it is asked to, and drops the
+  late-evening attempts most often, since that is the middle of its busiest
+  hours: over 56 days the 22:00-23:00 local window fired on 45% of them. A
+  session after the last run of the day therefore leaves a zero, which is a
+  claim the data elsewhere contradicts — renshuu's day-streak resets when a day
+  is missed, so a streak that climbs across a zero day proves the day was
+  studied and the archive was simply not looking. Each snapshot run checks for
+  that and fills those days with the median of comparable nearby days, marked
+  `source: "estimate"` with a note. Without the streak's corroboration a zero
+  stays a zero: see [`src/lib/backfill.ts`](src/lib/backfill.ts). Nothing renders that flag — one filled-in day moves no total worth
   caring about, and marking it up cluttered the heatmap for a distinction that
   only matters when you go looking. It lives in the file so the answer to "why
   is this number 86" is written down.
