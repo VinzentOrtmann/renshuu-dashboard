@@ -47502,11 +47502,11 @@
     },
     {
       "date": "2026-12-29",
-      "capturedAt": "2026-12-29T14:36:06.370Z",
+      "capturedAt": "2026-12-29T21:37:19.716Z",
       "adventureLevel": 276,
       "studiedToday": {
-        "all": 129,
-        "vocab": 129,
+        "all": 436,
+        "vocab": 436,
         "kanji": 0,
         "grammar": 0,
         "sent": 0,
@@ -47514,16 +47514,16 @@
         "aconj": 0
       },
       "studiedTotal": {
-        "all": 7431,
-        "vocab": 5539,
+        "all": 7445,
+        "vocab": 5553,
         "kanji": 699,
         "grammar": 234,
         "sent": 959
       },
       "jlptProgress": {
         "vocab": {
-          "n1": 10,
-          "n2": 26,
+          "n1": 11,
+          "n2": 27,
           "n3": 100,
           "n4": 100,
           "n5": 100,
@@ -47568,21 +47568,21 @@
           "booktype": "vocab",
           "isFrozen": false,
           "studiedCount": 283,
-          "totalCount": 283,
+          "totalCount": 284,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 12
+          "dueToday": 0
         },
         {
           "id": "9664895",
           "name": "Pre-Advanced Words (N2)",
           "booktype": "vocab",
           "isFrozen": false,
-          "studiedCount": 477,
+          "studiedCount": 479,
           "totalCount": 1738,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 126
+          "dueToday": 77
         },
         {
           "id": "8983851",
@@ -47593,18 +47593,18 @@
           "totalCount": 2473,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 305
+          "dueToday": 92
         },
         {
           "id": "9813776",
           "name": "できる日本語中級",
           "booktype": "vocab",
           "isFrozen": false,
-          "studiedCount": 1196,
+          "studiedCount": 1201,
           "totalCount": 2386,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 190
+          "newToday": 2,
+          "newThisWeek": 2,
+          "dueToday": 116
         },
         {
           "id": "10372307",
@@ -47615,18 +47615,7 @@
           "totalCount": 574,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 59
-        },
-        {
-          "id": "10372301",
-          "name": "漢字検定10",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 313,
-          "totalCount": 357,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 69
+          "dueToday": 43
         },
         {
           "id": "9216681",
@@ -47637,7 +47626,7 @@
           "totalCount": 379,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 258
+          "dueToday": 259
         },
         {
           "id": "9179012",
@@ -47648,7 +47637,7 @@
           "totalCount": 325,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 101
+          "dueToday": 102
         },
         {
           "id": "9710674",
@@ -47846,6 +47835,17 @@
           "totalCount": 685,
           "newToday": 0,
           "newThisWeek": 0,
+          "dueToday": 0
+        },
+        {
+          "id": "10372301",
+          "name": "漢字検定10",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 323,
+          "totalCount": 357,
+          "newToday": 10,
+          "newThisWeek": 10,
           "dueToday": 0
         },
         {
