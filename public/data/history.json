@@ -48651,11 +48651,11 @@
     },
     {
       "date": "2027-01-01",
-      "capturedAt": "2027-01-01T10:18:59.182Z",
+      "capturedAt": "2027-01-01T18:34:52.522Z",
       "adventureLevel": 279,
       "studiedToday": {
-        "all": 68,
-        "vocab": 68,
+        "all": 234,
+        "vocab": 234,
         "kanji": 0,
         "grammar": 0,
         "sent": 0,
@@ -48672,7 +48672,7 @@
       "jlptProgress": {
         "vocab": {
           "n1": 11,
-          "n2": 28,
+          "n2": 29,
           "n3": 100,
           "n4": 100,
           "n5": 100,
@@ -48712,6 +48712,17 @@
       },
       "schedules": [
         {
+          "id": "9179005",
+          "name": "Mining",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 284,
+          "totalCount": 286,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 0
+        },
+        {
           "id": "9664895",
           "name": "Pre-Advanced Words (N2)",
           "booktype": "vocab",
@@ -48720,7 +48731,7 @@
           "totalCount": 1738,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 176
+          "dueToday": 167
         },
         {
           "id": "8983851",
@@ -48731,40 +48742,7 @@
           "totalCount": 2473,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 293
-        },
-        {
-          "id": "8260191",
-          "name": "Words for Japanese Basics",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 507,
-          "totalCount": 507,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 5
-        },
-        {
-          "id": "8375655",
-          "name": "Words for Pre-Intermediate",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 1074,
-          "totalCount": 1074,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 6
-        },
-        {
-          "id": "7932506",
-          "name": "Wörter für Japanisch-Anfänger",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 685,
-          "totalCount": 685,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 7
+          "dueToday": 143
         },
         {
           "id": "9813776",
@@ -48775,7 +48753,7 @@
           "totalCount": 2386,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 183
+          "dueToday": 152
         },
         {
           "id": "10372307",
@@ -48786,7 +48764,7 @@
           "totalCount": 574,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 76
+          "dueToday": 60
         },
         {
           "id": "10372301",
@@ -48797,7 +48775,7 @@
           "totalCount": 357,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 85
+          "dueToday": 81
         },
         {
           "id": "9216681",
@@ -48998,12 +48976,34 @@
           "dueToday": 0
         },
         {
-          "id": "9179005",
-          "name": "Mining",
+          "id": "8260191",
+          "name": "Words for Japanese Basics",
           "booktype": "vocab",
           "isFrozen": false,
-          "studiedCount": 284,
-          "totalCount": 284,
+          "studiedCount": 507,
+          "totalCount": 507,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 0
+        },
+        {
+          "id": "8375655",
+          "name": "Words for Pre-Intermediate",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 1074,
+          "totalCount": 1074,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 0
+        },
+        {
+          "id": "7932506",
+          "name": "Wörter für Japanisch-Anfänger",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 685,
+          "totalCount": 685,
           "newToday": 0,
           "newThisWeek": 0,
           "dueToday": 0
