@@ -48651,11 +48651,11 @@
     },
     {
       "date": "2027-01-01",
-      "capturedAt": "2027-01-01T08:04:48.270Z",
+      "capturedAt": "2027-01-01T10:18:59.182Z",
       "adventureLevel": 279,
       "studiedToday": {
-        "all": 0,
-        "vocab": 0,
+        "all": 68,
+        "vocab": 68,
         "kanji": 0,
         "grammar": 0,
         "sent": 0,
@@ -48712,50 +48712,6 @@
       },
       "schedules": [
         {
-          "id": "8260190",
-          "name": "Hiragana",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 104,
-          "totalCount": 104,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 1
-        },
-        {
-          "id": "9501014",
-          "name": "Kaishi1.5K",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 1479,
-          "totalCount": 1479,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 34
-        },
-        {
-          "id": "8187284",
-          "name": "Katakana",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 104,
-          "totalCount": 104,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 4
-        },
-        {
-          "id": "9179005",
-          "name": "Mining",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 284,
-          "totalCount": 284,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 29
-        },
-        {
           "id": "9664895",
           "name": "Pre-Advanced Words (N2)",
           "booktype": "vocab",
@@ -48764,7 +48720,7 @@
           "totalCount": 1738,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 178
+          "dueToday": 176
         },
         {
           "id": "8983851",
@@ -48775,7 +48731,7 @@
           "totalCount": 2473,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 311
+          "dueToday": 293
         },
         {
           "id": "8260191",
@@ -48786,7 +48742,7 @@
           "totalCount": 507,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 10
+          "dueToday": 5
         },
         {
           "id": "8375655",
@@ -48797,7 +48753,7 @@
           "totalCount": 1074,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 10
+          "dueToday": 6
         },
         {
           "id": "7932506",
@@ -48808,7 +48764,7 @@
           "totalCount": 685,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 11
+          "dueToday": 7
         },
         {
           "id": "9813776",
@@ -48819,7 +48775,7 @@
           "totalCount": 2386,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 196
+          "dueToday": 183
         },
         {
           "id": "10372307",
@@ -48830,7 +48786,7 @@
           "totalCount": 574,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 81
+          "dueToday": 76
         },
         {
           "id": "10372301",
@@ -48841,7 +48797,7 @@
           "totalCount": 357,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 87
+          "dueToday": 85
         },
         {
           "id": "9216681",
@@ -49007,6 +48963,50 @@
           "newToday": 0,
           "newThisWeek": 0,
           "dueToday": 37
+        },
+        {
+          "id": "8260190",
+          "name": "Hiragana",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 104,
+          "totalCount": 104,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 0
+        },
+        {
+          "id": "9501014",
+          "name": "Kaishi1.5K",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 1479,
+          "totalCount": 1479,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 0
+        },
+        {
+          "id": "8187284",
+          "name": "Katakana",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 104,
+          "totalCount": 104,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 0
+        },
+        {
+          "id": "9179005",
+          "name": "Mining",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 284,
+          "totalCount": 284,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 0
         },
         {
           "id": "8260192",
