@@ -49034,7 +49034,7 @@
     },
     {
       "date": "2027-01-02",
-      "capturedAt": "2027-01-02T01:55:51.543Z",
+      "capturedAt": "2027-01-02T07:15:06.508Z",
       "adventureLevel": 280,
       "studiedToday": {
         "all": 0,
@@ -49086,8 +49086,8 @@
         }
       },
       "dayStreaks": {
-        "vocab": 211,
-        "kanji": 0,
+        "vocab": 212,
+        "kanji": 1,
         "grammar": 0,
         "sent": 0,
         "conj": 0,
@@ -49103,6 +49103,17 @@
           "totalCount": 1479,
           "newToday": 0,
           "newThisWeek": 0,
+          "dueToday": 54
+        },
+        {
+          "id": "8187284",
+          "name": "Katakana",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 104,
+          "totalCount": 104,
+          "newToday": 0,
+          "newThisWeek": 0,
           "dueToday": 1
         },
         {
@@ -49114,7 +49125,7 @@
           "totalCount": 288,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 0
+          "dueToday": 18
         },
         {
           "id": "9664895",
@@ -49125,7 +49136,7 @@
           "totalCount": 1738,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 91
+          "dueToday": 176
         },
         {
           "id": "8983851",
@@ -49136,7 +49147,7 @@
           "totalCount": 2473,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 5
+          "dueToday": 413
         },
         {
           "id": "8260191",
@@ -49147,7 +49158,18 @@
           "totalCount": 507,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 1
+          "dueToday": 18
+        },
+        {
+          "id": "8375655",
+          "name": "Words for Pre-Intermediate",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 1074,
+          "totalCount": 1074,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 24
         },
         {
           "id": "7932506",
@@ -49158,7 +49180,7 @@
           "totalCount": 685,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 2
+          "dueToday": 13
         },
         {
           "id": "9813776",
@@ -49167,9 +49189,9 @@
           "isFrozen": false,
           "studiedCount": 1259,
           "totalCount": 2386,
-          "newToday": 15,
-          "newThisWeek": 15,
-          "dueToday": 3
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 270
         },
         {
           "id": "10372307",
@@ -49180,7 +49202,18 @@
           "totalCount": 574,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 35
+          "dueToday": 84
+        },
+        {
+          "id": "10372301",
+          "name": "漢字検定10",
+          "booktype": "vocab",
+          "isFrozen": false,
+          "studiedCount": 334,
+          "totalCount": 357,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 78
         },
         {
           "id": "9216681",
@@ -49191,7 +49224,7 @@
           "totalCount": 379,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 274
+          "dueToday": 280
         },
         {
           "id": "9179012",
@@ -49202,7 +49235,7 @@
           "totalCount": 326,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 107
+          "dueToday": 112
         },
         {
           "id": "9710674",
@@ -49213,7 +49246,18 @@
           "totalCount": 359,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 37
+          "dueToday": 45
+        },
+        {
+          "id": "8277523",
+          "name": "Pre-Intermediate Kanji (N4)",
+          "booktype": "kanji",
+          "isFrozen": false,
+          "studiedCount": 168,
+          "totalCount": 168,
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 2
         },
         {
           "id": "9814047",
@@ -49222,9 +49266,9 @@
           "isFrozen": false,
           "studiedCount": 409,
           "totalCount": 832,
-          "newToday": 6,
-          "newThisWeek": 6,
-          "dueToday": 266
+          "newToday": 0,
+          "newThisWeek": 0,
+          "dueToday": 283
         },
         {
           "id": "10372308",
@@ -49235,7 +49279,7 @@
           "totalCount": 160,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 43
+          "dueToday": 46
         },
         {
           "id": "10372306",
@@ -49246,7 +49290,7 @@
           "totalCount": 80,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 7
+          "dueToday": 8
         },
         {
           "id": "8983957",
@@ -49279,7 +49323,7 @@
           "totalCount": 138,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 125
+          "dueToday": 128
         },
         {
           "id": "9814051",
@@ -49312,7 +49356,7 @@
           "totalCount": 158,
           "newToday": 0,
           "newThisWeek": 0,
-          "dueToday": 24
+          "dueToday": 28
         },
         {
           "id": "9066023",
@@ -49337,56 +49381,12 @@
           "dueToday": 0
         },
         {
-          "id": "8187284",
-          "name": "Katakana",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 104,
-          "totalCount": 104,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 0
-        },
-        {
-          "id": "8375655",
-          "name": "Words for Pre-Intermediate",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 1074,
-          "totalCount": 1074,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 0
-        },
-        {
-          "id": "10372301",
-          "name": "漢字検定10",
-          "booktype": "vocab",
-          "isFrozen": false,
-          "studiedCount": 334,
-          "totalCount": 357,
-          "newToday": 5,
-          "newThisWeek": 5,
-          "dueToday": 0
-        },
-        {
           "id": "7932508",
           "name": "Kanji für Anfänger (N5)",
           "booktype": "kanji",
           "isFrozen": false,
           "studiedCount": 80,
           "totalCount": 80,
-          "newToday": 0,
-          "newThisWeek": 0,
-          "dueToday": 0
-        },
-        {
-          "id": "8277523",
-          "name": "Pre-Intermediate Kanji (N4)",
-          "booktype": "kanji",
-          "isFrozen": false,
-          "studiedCount": 168,
-          "totalCount": 168,
           "newToday": 0,
           "newThisWeek": 0,
           "dueToday": 0
